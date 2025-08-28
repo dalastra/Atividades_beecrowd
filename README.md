@@ -1,1 +1,2 @@
-# Atividades_beecrowd
+# Atividades beecrowd 🐝
+### Para testar a familiaridade com SQL
